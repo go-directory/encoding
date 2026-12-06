@@ -1,11 +1,16 @@
 package asn1
 
 import (
+	"os"
 	"strconv"
 )
 
 var (
 	itoa = strconv.Itoa
+)
+
+var (
+	getEnv = os.Getenv
 )
 
 /*
