@@ -173,7 +173,6 @@ func expectClass(rcvrClass, assnClass byte) (err error) {
 			itoa(int(rcvrClass)), ", want ",
 			itoa(int(assnClass)))
 	}
-	emitErr(err)
 
 	return
 }
@@ -184,7 +183,6 @@ func expectTag(rcvrTag, assnTag uint32) (err error) {
 			itoa(int(rcvrTag)), ", want ",
 			itoa(int(assnTag)))
 	}
-	emitErr(err)
 
 	return
 }
@@ -193,7 +191,6 @@ func expectConstructed(rcvrCons, assnCons bool) (err error) {
 	if rcvrCons != assnCons {
 		err = asn1Error("asn1: wrong constructed flag: got ",
 			bool2str(rcvrCons), ", want ", bool2str(assnCons))
-		emitErr(err)
 	}
 	return
 }
