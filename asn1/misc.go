@@ -7,6 +7,7 @@ import (
 
 var (
 	itoa = strconv.Itoa
+	puint = strconv.ParseUint
 )
 
 var (
